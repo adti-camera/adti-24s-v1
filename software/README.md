@@ -2,7 +2,6 @@
 
 [Documentation home](../README.md)
 
-
 Camera Assistant is the Windows desktop software for ADTi mapping
 cameras. It connects to the camera over the network for device
 detection, network configuration and camera parameter adjustment,
@@ -52,11 +51,3 @@ package is distributed separately from any developer SDK.
    changing network settings, reconnect using the new address and
    confirm the camera is still reachable.
 
-## Notes
-
-- The SDK uses a different configuration file with the same name
-  (`sg_customization.ini`). Do not copy the SDK file into the Camera
-  Assistant folder, or the other way around.
-- Keep each camera's board address unique on the network.
-- If detection fails, check power, Ethernet link, subnet and host
-  firewall first, then the configuration file contents.
