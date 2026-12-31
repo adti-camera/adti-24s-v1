@@ -28,6 +28,14 @@ supply or the aircraft power system. Recommended shutter interval:
 
 The official page does not specify the geotagging workflow or whether an external POS&CTRL module is required for the 24S V1. Confirm with ADTi before assuming real-time EXIF geotagging.
 
+## Trigger and parameter settings
+
+- PWM triggering via an ADTi PWM module
+- GPIO triggering directly from the flight controller
+- No MAVLink serial triggering
+
+Set parameters with the buttons on the ADTi control screen.
+
 ## Documentation
 
 - [Specifications](specifications/adti-24s-v1-specifications.md)
